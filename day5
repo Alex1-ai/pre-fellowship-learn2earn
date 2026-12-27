@@ -1,0 +1,70 @@
+## Practice: Study session vs. reading session
+
+This exercise demonstrates abstraction in computational thinking. Abstraction means focusing on important information while ignoring unnecessary details.
+
+### 1. Compare the two sessions
+
+| Field                 | Study session | Reading session |
+| --------------------- | ------------- | --------------- |
+| Learner name          | Yes           | Yes             |
+| Session date          | Yes           | Yes             |
+| Duration (minutes)    | Yes           | Yes             |
+| Session type          | Study         | Reading         |
+| Subject or book title | Optional      | Optional        |
+| Pen colour            | Unnecessary   | Unnecessary     |
+| Location              | Optional      | Optional        |
+
+### 2. Reusable record design
+
+We can use the same structure for both sessions.
+
+```
+SessionRecord:
+    learner_name
+    session_date
+    session_type
+    duration_minutes
+```
+
+### 3. Two example records
+
+Record 1 — Study session
+
+```
+learner_name: Alex
+session_date: 2026-12-27
+session_type: Study
+duration_minutes: 60
+```
+
+Record 2 — Reading session
+
+```
+learner_name: Alex
+session_date: 2026-12-27
+session_type: Reading
+duration_minutes: 45
+```
+
+### 4. Calculate the total
+
+```
+total_minutes = 60 + 45
+OUTPUT total_minutes
+```
+
+Output: 105 minutes.
+
+### 5. Knowledge check
+
+1. Which details must be saved to calculate totals?
+
+- Duration in minutes.
+- Learner name or ID, if calculating individual totals.
+- Session type, if calculating totals by activity.
+- Date, if calculating daily totals.
+
+2. Name one interesting detail that can safely be left out.
+
+The colour of the pen used during the study session.
+

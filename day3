@@ -1,0 +1,12 @@
+START
+
+    INPUT target_minutes
+    INPUT actual_minutes
+
+    IF actual_minutes >= target_minutes THEN
+        OUTPUT "Target reached"
+    ELSE
+        OUTPUT "Target not reached"
+    END IF
+
+STOP

@@ -1,0 +1,61 @@
+## Practice: Breaking down a study-progress tracker
+
+### 1. Identify the main actions
+* Add learner:  Enter and store the learner's name.
+* Set target     : Define the daily study-minute target.
+* Record session : Enter the number of minutes studied.
+* Calculate total: Add all recorded study minutes.
+* Check progress : Compare total minutes against the target.
+* Display report : Show the learner's study progress.
+
+### 2. Pseudocode
+
+```
+START
+
+    INPUT learner_name
+    INPUT target_minutes
+
+    SET total_minutes = 0
+
+    INPUT number_of_sessions
+
+    FOR each session
+        INPUT session_minutes
+        total_minutes = total_minutes + session_minutes
+    END FOR
+
+    IF total_minutes >= target_minutes THEN
+        SET status = "Target reached"
+    ELSE
+        SET status = "Target not reached"
+    END IF
+
+    OUTPUT learner_name
+    OUTPUT target_minutes
+    OUTPUT total_minutes
+    OUTPUT status
+
+STOP
+```
+
+### 3. Trace an example by hand
+
+Suppose a learner has a target of 120 minutes and completes three study sessions.
+
+
+
+The program checks:
+
+`125 >= 120` → True
+
+### 4. Expected output
+
+```
+Learner: Alex
+Target: 120 minutes
+Total studied: 125 minutes
+Status: Target reached
+```
+
+

@@ -1,0 +1,106 @@
+## 1. Five-step algorithm: Calculate study minutes for three days
+
+Objective: Calculate the total study minutes for three days while ignoring negative values.
+
+### Algorithm
+
+1. Start with a total of 0.
+2. Receive three study-minute values as input.
+3. Check each value to determine whether it is a valid number.
+4. If the value is a number and is greater than or equal to zero, add it to the total. Ignore negative values and reject non-numeric values.
+5. Display the final total study minutes.
+
+### 2. Three test examples and predictions
+
+Example 1: Normal input
+
+Input:
+
+```
+[25, -5, 35]
+```
+
+| Step  | Value | Action     | Total |
+| ----- | ----- | ---------- | ----- |
+| Start | -     | Initialize | 0     |
+| Day 1 | 25    | Add        | 25    |
+| Day 2 | -5    | Ignore     | 25    |
+| Day 3 | 35    | Add        | 60    |
+
+Expected result: 60 minutes
+
+Example 2: Empty input
+
+Input:
+
+```
+[]
+```
+
+- Start total at 0.
+- No values are available to process.
+- Nothing is added.
+
+Expected result: 0 minutes
+
+Example 3: Invalid input
+
+Input:
+
+```
+[30, "hello", 20]
+```
+
+- Start total at 0.
+- Add 30.
+- Reject "hello" because it is text, not a number.
+- Add 20.
+
+Expected result: 50 minutes
+
+### 3. Pseudocode
+
+```
+START
+
+    SET total = 0
+    INPUT study_minutes
+
+    FOR each value IN study_minutes
+
+        IF value is a number THEN
+
+            IF value >= 0 THEN
+                total = total + value
+            END IF
+
+        ELSE
+            OUTPUT "Invalid input ignored"
+        END IF
+
+    END FOR
+
+    OUTPUT total
+
+STOP
+```
+
+### 4. Knowledge check
+
+1. What is the empty-input result?
+
+Answer: `0 minutes`, because the total starts at zero and there are no values to add.
+
+2. If a value is text rather than a number, what rule would you document?
+
+Answer: Reject the text value, display an invalid-input message and continue processing the remaining valid values.
+
+### 5. Explanation of the design
+
+The algorithm follows a repeatable reasoning process:
+
+- Initialization: Start the total at zero.
+- Validation: Check whether each input is numeric.
+- Selection: Ignore negative values.
+- Iteration: Process all three days.
+- Output: Display the final calculated total.
